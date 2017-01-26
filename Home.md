@@ -1,5 +1,5 @@
 # Ares One Home Page
 
-## Prior to Jan 30
+## Week of Jan 23
 
 Before January 30, I created the proposal for the Ares One game.
