@@ -8,10 +8,14 @@ Before January 30, I created the proposal for the Ares One game.
 
 Worked on adding a basic version of the map to the game to see how the functionality works and to test different sprites.
 
-![](file:///C:/Users/Student/Pictures/ProjectPic1.png)
+![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic1.png)
 
 ## Week of Feb 13
 
 Fixed some rendering issues to prevent gaps between sprites during the game loading.
 
-![](file:///C:/Users/Student/Pictures/ProjectPic2.png)
+![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic2.png)
+
+## Week of Feb 21
+
+Created a basic map design that will be improved in the future. 
