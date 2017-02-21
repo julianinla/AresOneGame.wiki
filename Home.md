@@ -16,6 +16,8 @@ Fixed some rendering issues to prevent gaps between sprites during the game load
 
 ![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic2.png)
 
-## Week of Feb 21
+## Week of Feb 20
 
 Created a basic map design that incorporates the central region over the final map that will be implemented into the game. 
+
+![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic3.png)
