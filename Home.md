@@ -18,4 +18,4 @@ Fixed some rendering issues to prevent gaps between sprites during the game load
 
 ## Week of Feb 21
 
-Created a basic map design that will be improved in the future. 
+Created a basic map design that incorporates the central region over the final map that will be implemented into the game. 
