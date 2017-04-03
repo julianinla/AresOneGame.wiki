@@ -21,3 +21,9 @@ Fixed some rendering issues to prevent gaps between sprites during the game load
 Created a basic map design that incorporates the central region over the final map that will be implemented into the game. 
 
 ![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic3.png)
+
+## Week of Mar 27
+
+Decided to change the direction of the game due to difficulties with a previous iteration. The current game is now a 2D platformer with a basic feel whose goal is to complete all the movies. I've begun with the basic elements of this game.
+
+
