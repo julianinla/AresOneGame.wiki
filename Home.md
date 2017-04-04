@@ -26,8 +26,6 @@ Created a basic map design that incorporates the central region over the final m
 
 Decided to change the direction of the game due to difficulties with a previous iteration. The current game is now a 2D platformer with a basic feel whose goal is to complete all the movies. I've begun with the basic elements of this game.
 
-![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic4.png)
-
 ## Week of Apr 3
 
 Added a character that the player can move around the jump. The character has a sprite triggered when it runs and can also jump. 
