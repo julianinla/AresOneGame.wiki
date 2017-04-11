@@ -31,3 +31,9 @@ Decided to change the direction of the game due to difficulties with a previous 
 Added a character that the player can move around the jump. The character has a sprite triggered when it runs and can also jump. 
 
 ![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic5.png)
+
+Added spikes that cause the player to reload the initial level. Also, allowed the player to detect the exit collision.
+
+## Week of Apr 10
+
+
