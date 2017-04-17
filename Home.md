@@ -36,4 +36,4 @@ Added spikes that cause the player to reload the initial level. Also, allowed th
 
 ## Week of Apr 10
 
-
+Now the character to hit the exit of a level and load a next level. A player death will reload the first level of the game.
