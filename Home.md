@@ -37,3 +37,7 @@ Added spikes that cause the player to reload the initial level. Also, allowed th
 ## Week of Apr 10
 
 Now the character to hit the exit of a level and load a next level. A player death will reload the first level of the game.
+
+## Week of Apr 17
+
+Added a Sound Controller to the game. Put a music track into the game that plays when the game starts up. Added a sound effect that plays when the character dies. Planning to add another sound effect for exiting the level and more pitches for variation.
