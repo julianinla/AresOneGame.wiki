@@ -41,3 +41,7 @@ Now the character to hit the exit of a level and load a next level. A player dea
 ## Week of Apr 17
 
 Added a Sound Controller to the game. Put a music track into the game that plays when the game starts up. Added a sound effect that plays when the character dies. Planning to add another sound effect for exiting the level and more pitches for variation.
+
+## Week of Apr 24
+
+Added functionality that causes the sprite to flip into the direction it is moving using Quaternions. Also fixed problems where the character would not die if they fell off the sides of the map.
