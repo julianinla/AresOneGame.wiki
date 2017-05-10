@@ -45,3 +45,9 @@ Added a Sound Controller to the game. Put a music track into the game that plays
 ## Week of Apr 24
 
 Added functionality that causes the sprite to flip into the direction it is moving using Quaternions. Also fixed problems where the character would not die if they fell off the sides of the map.
+
+## Week of May 1
+
+Added start screen to the beginning of the game.
+
+![](https://github.com/julianinla/AresOneGame/blob/master/ProjectPic6.png)
